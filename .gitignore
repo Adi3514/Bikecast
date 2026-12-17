@@ -1,0 +1,19 @@
+# Data (downloaded by script, never committed)
+data/*
+!data/.gitkeep
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+
+# Notebooks & tooling
+.ipynb_checkpoints/
+mlruns/
+.vscode/
+.DS_Store
+.env
